@@ -8,7 +8,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success?style=for-the-badge&logo=google)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Privacy Focused](https://img.shields.io/badge/Privacy-100%25_Local-blueviolet?style=for-the-badge&logo=shield)](https://github.com/Oxazite)
-[![Version](https://img.shields.io/badge/Version-2.0.0-orange?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-2.0.1-orange?style=for-the-badge)](#)
 
 <br/>
 
@@ -51,18 +51,19 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 
 - **Save anything from anywhere**: Right-click any image, GIF, or video on the web, drag and drop files, or save straight from Messenger chats.
 - **Your own sticker drawer**: Open your collection right in the chat bar, search instantly, filter by GIF/Image/Video, and organize favorites into custom tabs.
+- **Collapsible & resizable sidebars**: Toggle the left (`Ctrl+B`) or right (`Ctrl+Shift+B`) Messenger sidebars and drag panel dividers to customize your workspace width.
 - **Easy built-in editor**: Crop & zoom, flip, add or remove white and gradient sticker outlines, and trim video clips before sending.
 - **Extra chat perks**: Download voice messages and hide your Read or Typing status globally or per person.
 - **100% private**: Everything stays on your device with easy backup and restore—no account or tracking.
 
 ---
 
-## 🆕 What's New in v2.0.0
+## 🆕 What's New in v2.0.1
 
-- **In-Page Crop & Video Trimmer**: Adjust sticker framing and trim video clips right inside the preview window.
-- **Outline & Flip Styles**: Toggle white or gradient sticker outlines and flip stickers horizontally in one click.
-- **Custom Read & Typing Privacy**: Hide or allow Read Receipts and Typing Status per conversation or for everyone.
-- **Faster & More Reliable Backups**: Smooth full-library backup export/import, bulk actions, and instant multi-tab sync.
+- **Collapsible & Resizable Sidebars**: Toggle the left (`Ctrl+B`) or right (`Ctrl+Shift+B`) Messenger sidebar and drag either divider seam to adjust panel widths (double-click to reset).
+- **Native Messenger-Style Tooltips**: Sleek rounded pill tooltips matching Messenger's dark and light themes on the sidebar toggle button, resize seams, and Media Manager button.
+- **Smarter Drawer Layout & Zoom Stability**: Remembers your drawer position and size per view, snaps cleanly to screen corners, scales proportionately when zooming, and removes the dead Facebook Messages scrollbar.
+- **Rock-Solid Chatbar Button & Cross-Browser Polish**: Reliable `+` button injection across layouts and locales with hardened support across Chrome, Brave, Edge, Opera, Arc, and Vivaldi.
 
 ---
 
