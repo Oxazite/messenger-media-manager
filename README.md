@@ -8,7 +8,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success?style=for-the-badge&logo=google)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Privacy Focused](https://img.shields.io/badge/Privacy-100%25_Local-blueviolet?style=for-the-badge&logo=shield)](https://github.com/Oxazite)
-[![Version](https://img.shields.io/badge/Version-2.0.2-orange?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-2.0.3-orange?style=for-the-badge)](#)
 
 <br/>
 
@@ -58,8 +58,9 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 
 ---
 
-## 🆕 What's New in v2.0.2
+## 🆕 What's New in v2.0.3
 
+- **Single-Category JSON Backup & Export**: Right-click any category tab to export only that category cleanly as JSON (`Export JSON (Backup)`) or ZIP (`Download Media (ZIP)`) without leaking other categories.
 - **Collapsible & Resizable Sidebars**: Toggle the left (`Ctrl+B`) or right (`Ctrl+Shift+B`) Messenger sidebar and drag either divider seam to adjust panel widths (double-click to reset), with instant view/resize sync and full `"No chats selected"` screen support.
 - **Native Messenger-Style Tooltips**: Sleek rounded pill tooltips matching Messenger's dark and light themes on the sidebar toggle button, resize seams, and Media Manager button.
 - **Smarter Drawer Layout & Zoom Stability**: Remembers your drawer position and size per view, snaps cleanly to screen corners, scales proportionately when zooming, and removes the dead Facebook Messages scrollbar.
