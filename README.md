@@ -8,7 +8,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success?style=for-the-badge&logo=google)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Privacy Focused](https://img.shields.io/badge/Privacy-100%25_Local-blueviolet?style=for-the-badge&logo=shield)](https://github.com/Oxazite)
-[![Version](https://img.shields.io/badge/Version-2.0.3-orange?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-2.0.4-orange?style=for-the-badge)](#)
 
 <br/>
 
@@ -58,13 +58,12 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 
 ---
 
-## 🆕 What's New in v2.0.3
+## 🆕 What's New in v2.0.4
 
-- **Single-Category JSON Backup & Export**: Right-click any category tab to export only that category cleanly as JSON (`Export JSON (Backup)`) or ZIP (`Download Media (ZIP)`) without leaking other categories.
-- **Collapsible & Resizable Sidebars**: Toggle the left (`Ctrl+B`) or right (`Ctrl+Shift+B`) Messenger sidebar and drag either divider seam to adjust panel widths (double-click to reset), with instant view/resize sync and full `"No chats selected"` screen support.
-- **Native Messenger-Style Tooltips**: Sleek rounded pill tooltips matching Messenger's dark and light themes on the sidebar toggle button, resize seams, and Media Manager button.
-- **Smarter Drawer Layout & Zoom Stability**: Remembers your drawer position and size per view, snaps cleanly to screen corners, scales proportionately when zooming, and removes the dead Facebook Messages scrollbar.
-- **Rock-Solid Chatbar Button & Cross-Browser Polish**: Reliable `+` button injection across layouts and locales with hardened support across Chrome, Brave, Edge, Opera, Arc, and Vivaldi.
+- **Faster & Lighter Messenger Experience**: Media encoding libraries load on demand only when editing or exporting, the drawer warms up quietly during idle time with zero background blur when closed, and idle network/typing overhead is eliminated so Messenger stays snappy.
+- **Instant Right-Click Menu Dismissal**: Media and category right-click menus now stack cleanly above the drawer and close immediately on any outside click, right-click elsewhere, or `Escape`.
+- **Non-Destructive Edit Copies**: Renaming or tagging updates your item in place, while any visual or media edit (crop, flip, outline, trim, GIF conversion, or preview frame change) automatically saves as a new copy right beside the original.
+- **Custom Video Preview Frame Picker**: Scrub to any moment in a video inside the editor to set that exact frame as its drawer thumbnail, complete with a timeline marker and one-click jump/clear controls.
 
 ---
 
