@@ -64,6 +64,10 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 - **Instant Right-Click Menu Dismissal**: Media and category right-click menus now stack cleanly above the drawer and close immediately on any outside click, right-click elsewhere, or `Escape`.
 - **Non-Destructive Edit Copies**: Renaming or tagging updates your item in place, while any visual or media edit (crop, flip, outline, trim, GIF conversion, or preview frame change) automatically saves as a new copy right beside the original.
 - **Custom Video Preview Frame Picker**: Scrub to any moment in a video inside the editor to set that exact frame as its drawer thumbnail, complete with a timeline marker and one-click jump/clear controls.
+- **Smaller Local Storage**: Automatically deduplicates saved media storage with zero quality loss, shrinking disk usage by up to ~3x.
+- **Non-Blocking Messenger Popups**: Reaction trays, emoji pickers, and message menus float cleanly above the drawer so you can react without moving or closing MMM.
+- **Smoother GIF Grid Playback**: Eliminated simultaneous GIF playback resets during scrolling and background updates.
+- **Favorite Order Preservation & Smarter Shortcuts**: Favoriting keeps items in place; `Ctrl +` / `Ctrl -` / `Ctrl 0` zoom inside the MMM UI (and zoom your browser normally outside); `PageUp` / `PageDown` flip through categories while hovering inside MMM.
 
 ---
 
