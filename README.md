@@ -8,7 +8,7 @@
 
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-success?style=for-the-badge&logo=google)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Privacy Focused](https://img.shields.io/badge/Privacy-100%25_Local-blueviolet?style=for-the-badge&logo=shield)](https://github.com/Oxazite)
-[![Version](https://img.shields.io/badge/Version-2.0.4-orange?style=for-the-badge)](#)
+[![Version](https://img.shields.io/badge/Version-2.0.5-orange?style=for-the-badge)](#)
 
 <br/>
 
@@ -58,16 +58,11 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 
 ---
 
-## 🆕 What's New in v2.0.4
+## 🆕 What's New in v2.0.5
 
-- **Faster & Lighter Messenger Experience**: Media encoding libraries load on demand only when editing or exporting, the drawer warms up quietly during idle time with zero background blur when closed, and idle network/typing overhead is eliminated so Messenger stays snappy.
-- **Instant Right-Click Menu Dismissal**: Media and category right-click menus now stack cleanly above the drawer and close immediately on any outside click, right-click elsewhere, or `Escape`.
-- **Non-Destructive Edit Copies**: Renaming or tagging updates your item in place, while any visual or media edit (crop, flip, outline, trim, GIF conversion, or preview frame change) automatically saves as a new copy right beside the original.
-- **Custom Video Preview Frame Picker**: Scrub to any moment in a video inside the editor to set that exact frame as its drawer thumbnail, complete with a timeline marker and one-click jump/clear controls.
-- **Smaller Local Storage**: Automatically deduplicates saved media storage with zero quality loss, shrinking disk usage by up to ~3x.
-- **Non-Blocking Messenger Popups**: Reaction trays, emoji pickers, and message menus float cleanly above the drawer so you can react without moving or closing MMM.
-- **Smoother GIF Grid Playback**: Eliminated simultaneous GIF playback resets during scrolling and background updates.
-- **Favorite Order Preservation & Smarter Shortcuts**: Favoriting keeps items in place; `Ctrl +` / `Ctrl -` / `Ctrl 0` zoom inside the MMM UI (and zoom your browser normally outside); `PageUp` / `PageDown` flip through categories while hovering inside MMM.
+- **Unified "Send as sticker" Toggle**: One clean **Send as sticker** option (`STK`, on by default) now controls both images and GIFs—turn it off anytime to send original photos and GIFs directly, while videos always send as videos.
+- **Direct E2EE Image & Video Sending**: In end-to-end encrypted chats, static images and videos now send directly without staging in the chatbox, matching stickers and GIFs for seamless one-click sending.
+- **Original Format & Quality Preservation**: Keeps native GIFs untouched when sending as GIFs, preserves `.jpg`/`.png`/`.mp4`/`.webm` formats, converts static `.webp` cleanly to lossless `.png` in photo mode, and cleanly clears sticker metadata when sending original media.
 
 ---
 
