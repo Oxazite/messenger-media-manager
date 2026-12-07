@@ -61,8 +61,8 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 ## 🆕 What's New in v2.0.5
 
 - **Unified "Send as sticker" Toggle**: One clean **Send as sticker** option (`STK`, on by default) now controls both images and GIFs—turn it off anytime to send original photos and GIFs directly, while videos always send as videos.
-- **Direct E2EE Image & Video Sending**: In end-to-end encrypted chats, static images and videos now send directly without staging in the chatbox, matching stickers and GIFs for seamless one-click sending.
-- **Original Format & Quality Preservation**: Keeps native GIFs untouched when sending as GIFs, preserves `.jpg`/`.png`/`.mp4`/`.webm` formats, converts static `.webp` cleanly to lossless `.png` in photo mode, and cleanly clears sticker metadata when sending original media.
+- **Direct E2EE Lossless Photo & Video Sending**: In end-to-end encrypted chats, static images and videos send directly without staging in the chatbox, preserving lossless transparent PNGs and full-resolution photos up to `16 MiB` alongside original `.jpg`/`.png`/`.mp4`/`.webm` formats.
+- **Smoother E2EE Stealth Loading & Original Format Preservation**: Hardened Stealth Mode syncing so encrypted threads load cleanly without stalls, while keeping native GIFs untouched and converting static `.webp` cleanly to lossless `.png` in photo mode.
 
 ---
 
