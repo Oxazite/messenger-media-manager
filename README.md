@@ -63,7 +63,8 @@ https://github.com/user-attachments/assets/3db299bb-dfd1-4e85-ad75-0f0bbd268775
 - **Unified "Send as sticker" Toggle**: One clean **Send as sticker** option (`STK`, on by default) now controls both images and GIFs—turn it off anytime to send original photos and GIFs directly, while videos always send as videos.
 - **Direct E2EE Lossless Photo & Video Sending**: In end-to-end encrypted chats, static images and videos send directly without staging in the chatbox, preserving lossless transparent PNGs and full-resolution photos up to `16 MiB` alongside original `.jpg`/`.png`/`.mp4`/`.webm` formats.
 - **Smoother E2EE Stealth Loading & Original Format Preservation**: Hardened Stealth Mode syncing so encrypted threads load cleanly without stalls, while keeping native GIFs untouched and converting static `.webp` cleanly to lossless `.png` in photo mode.
-- **Non-Blocking Popup Layering**: Lowered MMM chrome above only the usual chat/feed panes and broadened portal/hover overlay elevation so reaction trays, message menus, hoverbars, and dialogs always render on top of MMM.
+- **Non-Blocking Popup Layering**: Lowered MMM chrome above only the usual chat/feed panes and broadened portal/banner/hover overlay elevation so Facebook Notifications, 9-dot Menu, Account/Search dropdowns, toasts, reaction trays, message menus, hoverbars, and dialogs always render on top of MMM.
+- **More Reliable Sticker Sending**: Hardened sticker dispatch timing, send-button & upload-readiness detection, serialized queuing, and floating chat-popup E2EE detection to eliminate intermittent missed or stalled sticker sends across regular and E2EE threads.
 
 ---
 
